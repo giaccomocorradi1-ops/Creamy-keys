@@ -1,0 +1,14 @@
+# Rust build output
+/target/
+
+# IDE & OS metadata
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Runtime user config (stored in %APPDATA%\LuditechCreamyKeys\config.ini)
+config.ini
